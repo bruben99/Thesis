@@ -52,7 +52,7 @@ The LED-panel is connected to a mount on the end of the robot arm. The LED-panel
 
 This is the Camera used in this thesis.
 ```
-This camera is the exo????? camera[ref] specs:
+This camera is the exo???? camera[ref] specs:
 -mono
 -resolution
 -
